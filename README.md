@@ -50,5 +50,5 @@ A fully responsive full-stack web application for managing an online bookstore w
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/MERN-BookStore.git
+git clone https://github.com/ManglamX/BookStore.git
 cd bookstore-management
